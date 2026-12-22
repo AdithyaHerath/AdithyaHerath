@@ -69,7 +69,6 @@ My koi started as a tiny pale hatchling. Every commit, PR and issue helps it gro
 | [Web Forum](https://github.com/AdithyaHerath/web-forum) | Discussion forum web app | PHP |
 | [Project Fullstack](https://github.com/AdithyaHerath/project-fullstack) | Full-stack web application | TypeScript · JavaScript · mongodb |
 | [Christmas Glitch](https://github.com/AdithyaHerath/christmas-glitch) | Interactive holiday page with glitch animation and falling snow | HTML · CSS · JS |
-| [GPA Calculator](https://github.com/AdithyaHerath/GPA-Calculator) | Simple GPA calculator | HTML |
 
 
 ## ☕ Support
